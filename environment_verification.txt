@@ -1,0 +1,15 @@
+PS C:\Users\agblo\Downloads\AI Things\ai_labs> .\ai_env\Scripts\activate
+(ai_env) PS C:\Users\agblo\Downloads\AI Things\ai_labs> (Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned) ; (& "c:\Users\agblo\Downloads\AI Things\ai_labs\ai_env\Scripts\Activate.ps1")
+(ai_env) PS C:\Users\agblo\Downloads\AI Things\ai_labs> python .\environment_test.py                                  
+==================================================                                 
+LAB 0: ENVIRONMENT VERIFICATION
+==================================================
+✅ Python Version: 3.11.9
+✅ OS: Windows 10
+✅ NumPy: 2.4.6
+✅ Pandas: 3.0.3
+✅ Matplotlib: 3.10.9
+✅ Seaborn: 0.13.2
+✅ Virtual Environment: Active (C:\Users\agblo\Downloads\AI Things\ai_labs\ai_env)
+==================================================
+(ai_env) PS C:\Users\agblo\Downloads\AI Things\ai_labs> python .\environment_test.py 
